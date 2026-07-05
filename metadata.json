@@ -1,0 +1,8 @@
+{
+  "name": "البطاقة الشخصية الآلية",
+  "description": "نظام محاكاة وإدارة البطاقة الشخصية الآلية اليمنية - محفظة الهوية الرقمية الذكية",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

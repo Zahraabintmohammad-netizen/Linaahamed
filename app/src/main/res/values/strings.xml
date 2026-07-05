@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">البطاقة الشخصية الآلية</string>
+    <string name="card_name">الاسم</string>
+    <string name="card_dob">تاريخ الميلاد</string>
+    <string name="card_id_number">رقم الهوية</string>
+    <string name="error_invalid_id">يجب أن يكون رقم الهوية مكوناً من 11 رقماً بالضبط.</string>
+    <string name="error_invalid_dob">تاريخ الميلاد يجب أن يكون بالتنسيق YYYY-MM-DD</string>
+</resources>
